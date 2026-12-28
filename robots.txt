@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sandboxer-ai.github.io/sitemap.xml
